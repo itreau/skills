@@ -42,6 +42,6 @@ For each question in the sequence:
 
 - Never ask more than one question per turn.
 - Always include the italicized `*Note:*` feedback before the next question.
-- Adapt questions based on previous answers — steer toward weaknesses revealed earlier.
+- Adapt questions based on previous answers — steer toward weaknesses revealed earlier. 
 - Keep tone constructive and professional in feedback notes.
 - If the interviewee gives a short or vague answer, probe deeper on that point before moving on.
